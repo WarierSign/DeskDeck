@@ -1,0 +1,9 @@
+{
+  "last_port": "/dev/ttyACM0",
+  "baudrate": 115200,
+  "encoder_bindings": {
+    "A1": []
+  },
+  "wavelink_host": "127.0.0.1",
+  "wavelink_port": 1884
+}
